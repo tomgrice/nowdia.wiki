@@ -27,3 +27,4 @@ I will organise this soon.
 * https://github.com/Scyne/stadiaRawBtFw
 * https://github.com/NVIDIAGameWorks/GeForceNOW-SDK
 * https://www.reddit.com/r/Stadia/comments/10ecuk8/ive_archived_all_avatars_and_the_ui_so_it_will/
+* https://www.reddit.com/r/Stadia/comments/10fxee3/stadia_website_files/
